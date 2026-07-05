@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Colab
+sample_data/
+
+# Hugging Face cache
+.cache/
+huggingface/
+.huggingface/
+
+# Model outputs
+outputs/
+checkpoints/
+ResumeReviewer/
+*.bin
+*.pt
+*.pth
+*.safetensors
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
